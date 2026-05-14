@@ -21,9 +21,6 @@ Vamos a crear un juego sencillo llamado "Adivina el número". La applicación ge
 ## Instrucciones para llevar a cabo el taller:
 ¡Manos a la Obra! Sigue las siguientes instrucciones para la elaboración de tu proyecto con Node.js y Vite usando vanilla JavaScript.
 
-#### Objetivo
-
-Aprender a crear un proyecto con Vite, comprender su estructura básica y practicar el uso de Vanilla JS para manipular el DOM y crear interactividad en una página web.
 
 #### Instrucciones paso a paso
 
